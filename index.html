@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>여름 축제 2026</title>
+<noscript><style>.card { opacity: 1 !important; transform: none !important; }</style></noscript>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', system-ui, 'Malgun Gothic', sans-serif; color: #333840; line-height: 1.6;
+    background: #ffffff;
+    min-height: 100vh;
+  }
+  a { text-decoration: none; color: inherit; }
+
+  .navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    height: 64px; padding: 0 48px; color: #181d26;
+    background: #ffffff;
+    position: sticky; top: 0; z-index: 100;
+    border-bottom: 1px solid #dddddd;
+  }
+  .navbar .logo { font-size: 1.1rem; font-weight: 600; letter-spacing: -.01em; color: #181d26; }
+  .navbar .menu { display: flex; gap: 2rem; list-style: none; }
+  .navbar .menu a { color: #333840; font-size: .95rem; font-weight: 500; transition: color .2s; }
+  .navbar .menu a:hover { color: #181d26; }
+
+  .hero {
+    position: relative; text-align: center; padding: 6rem 2rem 8rem;
+    background: linear-gradient(180deg, #c8e8f4 0%, #b8e2ee 50%, #88cce0 100%);
+    color: #003049; overflow: hidden;
+    animation: skyCycle 60s linear -30s infinite;
+  }
+  .hero .sun {
+    position: absolute; left: 50%; top: 10%;
+    width: 90px; height: 90px; border-radius: 50%;
+    background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%);
+    box-shadow: 0 0 70px rgba(255, 224, 102, .7);
+    transform: translateX(-50%);
+    animation: sunArc 60s linear -30s infinite;
+  }
+  .hero .moon {
+    position: absolute; left: 50%; top: 10%;
+    width: 72px; height: 72px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #ffffff 0%, #e8eef7 60%, #c5d3e8 100%);
+    box-shadow: 0 0 45px rgba(200, 220, 255, .55), inset -10px -8px 0 rgba(170, 190, 220, .35);
+    opacity: 0;
+    transform: translateX(-50%);
+    animation: moonArc 60s linear -30s infinite;
+  }
+  .hero .stars {
+    position: absolute; inset: 0; pointer-events: none; opacity: 0;
+    background-image:
+      radial-gradient(1.6px 1.6px at 12% 22%, #fff, transparent 60%),
+      radial-gradient(1.4px 1.4px at 28% 14%, #fff, transparent 60%),
+      radial-gradient(2px 2px at 48% 26%, #fff, transparent 60%),
+      radial-gradient(1.2px 1.2px at 68% 12%, #fff, transparent 60%),
+      radial-gradient(1.6px 1.6px at 82% 24%, #fff, transparent 60%),
+      radial-gradient(1.2px 1.2px at 18% 40%, #fff, transparent 60%),
+      radial-gradient(1.8px 1.8px at 58% 38%, #fff, transparent 60%),
+      radial-gradient(1.2px 1.2px at 78% 42%, #fff, transparent 60%),
+      radial-gradient(1.4px 1.4px at 38% 18%, #fff, transparent 60%),
+      radial-gradient(1.2px 1.2px at 88% 16%, #fff, transparent 60%),
+      radial-gradient(1.4px 1.4px at 8% 32%, #fff, transparent 60%),
+      radial-gradient(1.2px 1.2px at 92% 34%, #fff, transparent 60%);
+    animation: starsCycle 60s linear -30s infinite;
+  }
+
+  @keyframes skyCycle {
+    0%  { background: linear-gradient(180deg, #0a1128 0%, #1a2a5e 50%, #2d3a8c 100%); }
+    0.5%  { background: linear-gradient(180deg, #0a1129 0%, #1a2a5f 50%, #2d3a8d 100%); }
+    1%  { background: linear-gradient(180deg, #0a122a 0%, #1b2b60 50%, #2e3b8e 100%); }
+    1.5%  { background: linear-gradient(180deg, #0b122c 0%, #1c2b62 50%, #2e3c90 100%); }
+    2%  { background: linear-gradient(180deg, #0b132e 0%, #1d2c64 50%, #2f3d92 100%); }
+    2.5%  { background: linear-gradient(180deg, #0c1330 0%, #1e2c66 50%, #303e94 100%); }
+    3%  { background: linear-gradient(180deg, #0d1332 0%, #1f2c68 50%, #313f96 100%); }
+    3.5%  { background: linear-gradient(180deg, #0e1434 0%, #202d69 50%, #324097 100%); }
+    4%  { background: linear-gradient(180deg, #0f1436 0%, #212d6b 50%, #344099 100%); }
+    4.5%  { background: linear-gradient(180deg, #101538 0%, #232d6c 50%, #35419b 100%); }
+    5%  { background: linear-gradient(180deg, #11153a 0%, #242e6e 50%, #37429c 100%); }
+    5.5%  { background: linear-gradient(180deg, #12153b 0%, #252f70 50%, #39439d 100%); }
+    6%  { background: linear-gradient(180deg, #13163d 0%, #273071 50%, #3a449f 100%); }
+    6.5%  { background: linear-gradient(180deg, #14163e 0%, #293273 50%, #3c44a0 100%); }
+    7%  { background: linear-gradient(180deg, #16173f 0%, #2a3374 50%, #3d45a1 100%); }
+    7.5%  { background: linear-gradient(180deg, #171740 0%, #2c3476 50%, #3f46a2 100%); }
+    8%  { background: linear-gradient(180deg, #181741 0%, #2e3578 50%, #4147a3 100%); }
+    8.5%  { background: linear-gradient(180deg, #1a1842 0%, #303679 50%, #4348a4 100%); }
+    9%  { background: linear-gradient(180deg, #1b1844 0%, #32367b 50%, #4548a4 100%); }
+    9.5%  { background: linear-gradient(180deg, #1c1945 0%, #34377c 50%, #4749a5 100%); }
+    10% { background: linear-gradient(180deg, #1e1946 0%, #36387e 50%, #494aa6 100%); }
+    10.5% { background: linear-gradient(180deg, #201947 0%, #383980 50%, #4b4ba7 100%); }
+    11% { background: linear-gradient(180deg, #211a48 0%, #3b3a81 50%, #4d4ca8 100%); }
+    11.5% { background: linear-gradient(180deg, #231a48 0%, #3d3a83 50%, #4f4ea9 100%); }
+    12% { background: linear-gradient(180deg, #251b49 0%, #403b85 50%, #524fa9 100%); }
+    12.5% { background: linear-gradient(180deg, #271b4a 0%, #423c86 50%, #5450aa 100%); }
+    13% { background: linear-gradient(180deg, #291b4b 0%, #453d87 50%, #5651ab 100%); }
+    13.5% { background: linear-gradient(180deg, #2b1c4c 0%, #473e87 50%, #5952ab 100%); }
+    14% { background: linear-gradient(180deg, #2d1c4c 0%, #4a3e88 50%, #5b54ab 100%); }
+    14.5% { background: linear-gradient(180deg, #2f1d4d 0%, #4c3f88 50%, #5e55ac 100%); }
+    15% { background: linear-gradient(180deg, #311d4e 0%, #4f4088 50%, #6056ac 100%); }
+    15.5% { background: linear-gradient(180deg, #331d4f 0%, #524188 50%, #6257ad 100%); }
+    16% { background: linear-gradient(180deg, #351e50 0%, #554288 50%, #6558ad 100%); }
+    16.5% { background: linear-gradient(180deg, #371e50 0%, #574388 50%, #6759ae 100%); }
+    17% { background: linear-gradient(180deg, #3a1f51 0%, #5a4488 50%, #6a5bae 100%); }
+    17.5% { background: linear-gradient(180deg, #3c1f52 0%, #5d4588 50%, #6d5cae 100%); }
+    18% { background: linear-gradient(180deg, #3e1f53 0%, #604688 50%, #715eae 100%); }
+    18.5% { background: linear-gradient(180deg, #412054 0%, #624788 50%, #765fad 100%); }
+    19% { background: linear-gradient(180deg, #432055 0%, #654888 50%, #7b61ac 100%); }
+    19.5% { background: linear-gradient(180deg, #462155 0%, #684988 50%, #8062ab 100%); }
+    20% { background: linear-gradient(180deg, #482156 0%, #6b4a88 50%, #8664a8 100%); }
+    20.5% { background: linear-gradient(180deg, #4b2256 0%, #6e4a87 50%, #8c65a4 100%); }
+    21% { background: linear-gradient(180deg, #4d2256 0%, #724b87 50%, #9266a0 100%); }
+    21.5% { background: linear-gradient(180deg, #502356 0%, #754b86 50%, #99679a 100%); }
+    22% { background: linear-gradient(180deg, #522356 0%, #794b85 50%, #a06894 100%); }
+    22.5% { background: linear-gradient(180deg, #552456 0%, #7c4c84 50%, #a86a8e 100%); }
+    23% { background: linear-gradient(180deg, #582556 0%, #7f4e83 50%, #b16c87 100%); }
+    23.5% { background: linear-gradient(180deg, #5a2556 0%, #835082 50%, #bb6f7f 100%); }
+    24% { background: linear-gradient(180deg, #5d2656 0%, #865282 50%, #c67277 100%); }
+    24.5% { background: linear-gradient(180deg, #5f2756 0%, #895481 50%, #cf756f 100%); }
+    25% { background: linear-gradient(180deg, #622856 0%, #8c5680 50%, #d7786a 100%); }
+    25.5% { background: linear-gradient(180deg, #642956 0%, #8f577f 50%, #dd7c67 100%); }
+    26% { background: linear-gradient(180deg, #672a55 0%, #92597e 50%, #e18065 100%); }
+    26.5% { background: linear-gradient(180deg, #692c55 0%, #955a7e 50%, #e48464 100%); }
+    27% { background: linear-gradient(180deg, #6c2d54 0%, #975b7d 50%, #e78864 100%); }
+    27.5% { background: linear-gradient(180deg, #6e2e54 0%, #9a5c7c 50%, #ea8c64 100%); }
+    28% { background: linear-gradient(180deg, #702f53 0%, #9c5d7b 50%, #ee8f64 100%); }
+    28.5% { background: linear-gradient(180deg, #732f52 0%, #9f5e79 50%, #f29363 100%); }
+    29% { background: linear-gradient(180deg, #752f51 0%, #a15f77 50%, #f69664 100%); }
+    29.5% { background: linear-gradient(180deg, #773150 0%, #a46077 50%, #f99966 100%); }
+    30% { background: linear-gradient(180deg, #7a3452 0%, #a66478 50%, #fb9e6a 100%); }
+    30.5% { background: linear-gradient(180deg, #7d3955 0%, #a9697b 50%, #fca472 100%); }
+    31% { background: linear-gradient(180deg, #80415a 0%, #ac707f 50%, #fcab7c 100%); }
+    31.5% { background: linear-gradient(180deg, #82495f 0%, #ae7884 50%, #fcb288 100%); }
+    32% { background: linear-gradient(180deg, #855166 0%, #b1818a 50%, #faba94 100%); }
+    32.5% { background: linear-gradient(180deg, #885a6e 0%, #b48a92 50%, #f8c0a0 100%); }
+    33% { background: linear-gradient(180deg, #8b6377 0%, #b7949c 50%, #f5c6ac 100%); }
+    33.5% { background: linear-gradient(180deg, #8e6c83 0%, #ba9fa9 50%, #f1cbb8 100%); }
+    34% { background: linear-gradient(180deg, #91768f 0%, #bdaab6 50%, #ecd1c4 100%); }
+    34.5% { background: linear-gradient(180deg, #93809a 0%, #c0b4c2 50%, #e6d5cf 100%); }
+    35% { background: linear-gradient(180deg, #9488a4 0%, #c0bccc 50%, #e0d8d8 100%); }
+    35.5% { background: linear-gradient(180deg, #938fac 0%, #bec2d2 50%, #d9dade 100%); }
+    36% { background: linear-gradient(180deg, #8f96b3 0%, #bac6d6 50%, #d1dae2 100%); }
+    36.5% { background: linear-gradient(180deg, #8c9cb9 0%, #b5c9d9 50%, #c9dae5 100%); }
+    37% { background: linear-gradient(180deg, #89a2be 0%, #b0cbdb 50%, #c0d9e6 100%); }
+    37.5% { background: linear-gradient(180deg, #88a8c4 0%, #aecede 50%, #b8d8e8 100%); }
+    38% { background: linear-gradient(180deg, #8aaeca 0%, #aed1e2 50%, #afd7e9 100%); }
+    38.5% { background: linear-gradient(180deg, #8fb4cf 0%, #b0d4e5 50%, #a6d5e9 100%); }
+    39% { background: linear-gradient(180deg, #94bad4 0%, #b3d7e9 50%, #9dd4e9 100%); }
+    39.5% { background: linear-gradient(180deg, #9abfd8 0%, #b6daec 50%, #95d2e9 100%); }
+    40% { background: linear-gradient(180deg, #9ec4dc 0%, #b8dcee 50%, #8ed0e8 100%); }
+    40.5% { background: linear-gradient(180deg, #a1c8de 0%, #b9deef 50%, #89cee7 100%); }
+    41% { background: linear-gradient(180deg, #a3cae0 0%, #b9dfef 50%, #85cde7 100%); }
+    41.5% { background: linear-gradient(180deg, #a5cde1 0%, #b9e1ef 50%, #83cbe6 100%); }
+    42% { background: linear-gradient(180deg, #a6cee1 0%, #b9e1ee 50%, #80c9e5 100%); }
+    42.5% { background: linear-gradient(180deg, #a8d0e2 0%, #b8e2ee 50%, #7ec8e4 100%); }
+    43% { background: linear-gradient(180deg, #a9d1e3 0%, #b7e2ee 50%, #7cc7e3 100%); }
+    43.5% { background: linear-gradient(180deg, #abd2e4 0%, #b5e2ee 50%, #79c6e2 100%); }
+    44% { background: linear-gradient(180deg, #acd3e5 0%, #b3e1ee 50%, #77c5e1 100%); }
+    44.5% { background: linear-gradient(180deg, #add3e5 0%, #b1e0ee 50%, #76c4e1 100%); }
+    45% { background: linear-gradient(180deg, #aed4e6 0%, #b0e0ee 50%, #76c4e0 100%); }
+    45.5% { background: linear-gradient(180deg, #afd4e6 0%, #afe0ee 50%, #77c4e0 100%); }
+    46% { background: linear-gradient(180deg, #afd4e6 0%, #aee1ee 50%, #7ac5e0 100%); }
+    46.5% { background: linear-gradient(180deg, #afd4e7 0%, #aee1ee 50%, #7dc6e0 100%); }
+    47% { background: linear-gradient(180deg, #b0d5e7 0%, #aee2ee 50%, #80c7e0 100%); }
+    47.5% { background: linear-gradient(180deg, #b2d6e8 0%, #aee2ee 50%, #82c8e0 100%); }
+    48% { background: linear-gradient(180deg, #b6d9ea 0%, #b0e2ee 50%, #84c9e0 100%); }
+    48.5% { background: linear-gradient(180deg, #bcdeed 0%, #b2e2ee 50%, #85cae0 100%); }
+    49% { background: linear-gradient(180deg, #c2e3f0 0%, #b5e2ee 50%, #87cbe0 100%); }
+    49.5% { background: linear-gradient(180deg, #c6e6f3 0%, #b7e2ee 50%, #88cce0 100%); }
+    50% { background: linear-gradient(180deg, #c8e8f4 0%, #b8e2ee 50%, #88cce0 100%); }
+    50.5% { background: linear-gradient(180deg, #c6e6f3 0%, #b7e2ee 50%, #88cce0 100%); }
+    51% { background: linear-gradient(180deg, #c2e3f0 0%, #b5e2ee 50%, #87cbe0 100%); }
+    51.5% { background: linear-gradient(180deg, #bcdeed 0%, #b2e2ee 50%, #85cae0 100%); }
+    52% { background: linear-gradient(180deg, #b6d9ea 0%, #b0e2ee 50%, #84c9e0 100%); }
+    52.5% { background: linear-gradient(180deg, #b2d6e8 0%, #aee2ee 50%, #82c8e0 100%); }
+    53% { background: linear-gradient(180deg, #b0d5e7 0%, #aee2ee 50%, #80c7e0 100%); }
+    53.5% { background: linear-gradient(180deg, #afd4e7 0%, #aee1ee 50%, #7dc6e0 100%); }
+    54% { background: linear-gradient(180deg, #afd4e6 0%, #aee1ee 50%, #7ac5e0 100%); }
+    54.5% { background: linear-gradient(180deg, #afd4e6 0%, #afe0ee 50%, #77c4e0 100%); }
+    55% { background: linear-gradient(180deg, #aed4e6 0%, #b0e0ee 50%, #76c4e0 100%); }
+    55.5% { background: linear-gradient(180deg, #add3e5 0%, #b1e0ee 50%, #76c4e1 100%); }
+    56% { background: linear-gradient(180deg, #acd3e5 0%, #b3e1ee 50%, #77c5e1 100%); }
+    56.5% { background: linear-gradient(180deg, #abd2e4 0%, #b5e2ee 50%, #79c6e2 100%); }
+    57% { background: linear-gradient(180deg, #a9d1e3 0%, #b7e2ee 50%, #7cc7e3 100%); }
+    57.5% { background: linear-gradient(180deg, #a8d0e2 0%, #b8e2ee 50%, #7ec8e4 100%); }
+    58% { background: linear-gradient(180deg, #a6cee1 0%, #b9e1ee 50%, #80c9e5 100%); }
+    58.5% { background: linear-gradient(180deg, #a5cde1 0%, #b9e1ef 50%, #83cbe6 100%); }
+    59% { background: linear-gradient(180deg, #a3cae0 0%, #b9dfef 50%, #85cde7 100%); }
+    59.5% { background: linear-gradient(180deg, #a1c8de 0%, #b9deef 50%, #89cee7 100%); }
+    60% { background: linear-gradient(180deg, #9ec4dc 0%, #b8dcee 50%, #8ed0e8 100%); }
+    60.5% { background: linear-gradient(180deg, #9abfd8 0%, #b6daec 50%, #95d2e9 100%); }
+    61% { background: linear-gradient(180deg, #94bad4 0%, #b3d7e9 50%, #9dd4e9 100%); }
+    61.5% { background: linear-gradient(180deg, #8fb4cf 0%, #b0d4e5 50%, #a6d5e9 100%); }
+    62% { background: linear-gradient(180deg, #8aaeca 0%, #aed1e2 50%, #afd7e9 100%); }
+    62.5% { background: linear-gradient(180deg, #88a8c4 0%, #aecede 50%, #b8d8e8 100%); }
+    63% { background: linear-gradient(180deg, #89a2be 0%, #b0cbdb 50%, #c0d9e6 100%); }
+    63.5% { background: linear-gradient(180deg, #8c9cb9 0%, #b5c9d9 50%, #c9dae5 100%); }
+    64% { background: linear-gradient(180deg, #8f96b3 0%, #bac6d6 50%, #d1dae2 100%); }
+    64.5% { background: linear-gradient(180deg, #938fac 0%, #bec2d2 50%, #d9dade 100%); }
+    65% { background: linear-gradient(180deg, #9488a4 0%, #c0bccc 50%, #e0d8d8 100%); }
+    65.5% { background: linear-gradient(180deg, #93809a 0%, #c0b4c2 50%, #e6d5cf 100%); }
+    66% { background: linear-gradient(180deg, #91768f 0%, #bdaab6 50%, #ecd1c4 100%); }
+    66.5% { background: linear-gradient(180deg, #8e6c83 0%, #ba9fa9 50%, #f1cbb8 100%); }
+    67% { background: linear-gradient(180deg, #8b6377 0%, #b7949c 50%, #f5c6ac 100%); }
+    67.5% { background: linear-gradient(180deg, #885a6e 0%, #b48a92 50%, #f8c0a0 100%); }
+    68% { background: linear-gradient(180deg, #855166 0%, #b1818a 50%, #faba94 100%); }
+    68.5% { background: linear-gradient(180deg, #82495f 0%, #ae7884 50%, #fcb288 100%); }
+    69% { background: linear-gradient(180deg, #80415a 0%, #ac707f 50%, #fcab7c 100%); }
+    69.5% { background: linear-gradient(180deg, #7d3955 0%, #a9697b 50%, #fca472 100%); }
+    70% { background: linear-gradient(180deg, #7a3452 0%, #a66478 50%, #fb9e6a 100%); }
+    70.5% { background: linear-gradient(180deg, #773150 0%, #a46077 50%, #f99966 100%); }
+    71% { background: linear-gradient(180deg, #752f51 0%, #a15f77 50%, #f69664 100%); }
+    71.5% { background: linear-gradient(180deg, #732f52 0%, #9f5e79 50%, #f29363 100%); }
+    72% { background: linear-gradient(180deg, #702f53 0%, #9c5d7b 50%, #ee8f64 100%); }
+    72.5% { background: linear-gradient(180deg, #6e2e54 0%, #9a5c7c 50%, #ea8c64 100%); }
+    73% { background: linear-gradient(180deg, #6c2d54 0%, #975b7d 50%, #e78864 100%); }
+    73.5% { background: linear-gradient(180deg, #692c55 0%, #955a7e 50%, #e48464 100%); }
+    74% { background: linear-gradient(180deg, #672a55 0%, #92597e 50%, #e18065 100%); }
+    74.5% { background: linear-gradient(180deg, #642956 0%, #8f577f 50%, #dd7c67 100%); }
+    75% { background: linear-gradient(180deg, #622856 0%, #8c5680 50%, #d7786a 100%); }
+    75.5% { background: linear-gradient(180deg, #5f2756 0%, #895481 50%, #cf756f 100%); }
+    76% { background: linear-gradient(180deg, #5d2656 0%, #865282 50%, #c67277 100%); }
+    76.5% { background: linear-gradient(180deg, #5a2556 0%, #835082 50%, #bb6f7f 100%); }
+    77% { background: linear-gradient(180deg, #582556 0%, #7f4e83 50%, #b16c87 100%); }
+    77.5% { background: linear-gradient(180deg, #552456 0%, #7c4c84 50%, #a86a8e 100%); }
+    78% { background: linear-gradient(180deg, #522356 0%, #794b85 50%, #a06894 100%); }
+    78.5% { background: linear-gradient(180deg, #502356 0%, #754b86 50%, #99679a 100%); }
+    79% { background: linear-gradient(180deg, #4d2256 0%, #724b87 50%, #9266a0 100%); }
+    79.5% { background: linear-gradient(180deg, #4b2256 0%, #6e4a87 50%, #8c65a4 100%); }
+    80% { background: linear-gradient(180deg, #482156 0%, #6b4a88 50%, #8664a8 100%); }
+    80.5% { background: linear-gradient(180deg, #462155 0%, #684988 50%, #8062ab 100%); }
+    81% { background: linear-gradient(180deg, #432055 0%, #654888 50%, #7b61ac 100%); }
+    81.5% { background: linear-gradient(180deg, #412054 0%, #624788 50%, #765fad 100%); }
+    82% { background: linear-gradient(180deg, #3e1f53 0%, #604688 50%, #715eae 100%); }
+    82.5% { background: linear-gradient(180deg, #3c1f52 0%, #5d4588 50%, #6d5cae 100%); }
+    83% { background: linear-gradient(180deg, #3a1f51 0%, #5a4488 50%, #6a5bae 100%); }
+    83.5% { background: linear-gradient(180deg, #371e50 0%, #574388 50%, #6759ae 100%); }
+    84% { background: linear-gradient(180deg, #351e50 0%, #554288 50%, #6558ad 100%); }
+    84.5% { background: linear-gradient(180deg, #331d4f 0%, #524188 50%, #6257ad 100%); }
+    85% { background: linear-gradient(180deg, #311d4e 0%, #4f4088 50%, #6056ac 100%); }
+    85.5% { background: linear-gradient(180deg, #2f1d4d 0%, #4c3f88 50%, #5e55ac 100%); }
+    86% { background: linear-gradient(180deg, #2d1c4c 0%, #4a3e88 50%, #5b54ab 100%); }
+    86.5% { background: linear-gradient(180deg, #2b1c4c 0%, #473e87 50%, #5952ab 100%); }
+    87% { background: linear-gradient(180deg, #291b4b 0%, #453d87 50%, #5651ab 100%); }
+    87.5% { background: linear-gradient(180deg, #271b4a 0%, #423c86 50%, #5450aa 100%); }
+    88% { background: linear-gradient(180deg, #251b49 0%, #403b85 50%, #524fa9 100%); }
+    88.5% { background: linear-gradient(180deg, #231a48 0%, #3d3a83 50%, #4f4ea9 100%); }
+    89% { background: linear-gradient(180deg, #211a48 0%, #3b3a81 50%, #4d4ca8 100%); }
+    89.5% { background: linear-gradient(180deg, #201947 0%, #383980 50%, #4b4ba7 100%); }
+    90% { background: linear-gradient(180deg, #1e1946 0%, #36387e 50%, #494aa6 100%); }
+    90.5% { background: linear-gradient(180deg, #1c1945 0%, #34377c 50%, #4749a5 100%); }
+    91% { background: linear-gradient(180deg, #1b1844 0%, #32367b 50%, #4548a4 100%); }
+    91.5% { background: linear-gradient(180deg, #1a1842 0%, #303679 50%, #4348a4 100%); }
+    92% { background: linear-gradient(180deg, #181741 0%, #2e3578 50%, #4147a3 100%); }
+    92.5% { background: linear-gradient(180deg, #171740 0%, #2c3476 50%, #3f46a2 100%); }
+    93% { background: linear-gradient(180deg, #16173f 0%, #2a3374 50%, #3d45a1 100%); }
+    93.5% { background: linear-gradient(180deg, #14163e 0%, #293273 50%, #3c44a0 100%); }
+    94% { background: linear-gradient(180deg, #13163d 0%, #273071 50%, #3a449f 100%); }
+    94.5% { background: linear-gradient(180deg, #12153b 0%, #252f70 50%, #39439d 100%); }
+    95% { background: linear-gradient(180deg, #11153a 0%, #242e6e 50%, #37429c 100%); }
+    95.5% { background: linear-gradient(180deg, #101538 0%, #232d6c 50%, #35419b 100%); }
+    96% { background: linear-gradient(180deg, #0f1436 0%, #212d6b 50%, #344099 100%); }
+    96.5% { background: linear-gradient(180deg, #0e1434 0%, #202d69 50%, #324097 100%); }
+    97% { background: linear-gradient(180deg, #0d1332 0%, #1f2c68 50%, #313f96 100%); }
+    97.5% { background: linear-gradient(180deg, #0c1330 0%, #1e2c66 50%, #303e94 100%); }
+    98% { background: linear-gradient(180deg, #0b132e 0%, #1d2c64 50%, #2f3d92 100%); }
+    98.5% { background: linear-gradient(180deg, #0b122c 0%, #1c2b62 50%, #2e3c90 100%); }
+    99% { background: linear-gradient(180deg, #0a122a 0%, #1b2b60 50%, #2e3b8e 100%); }
+    99.5% { background: linear-gradient(180deg, #0a1129 0%, #1a2a5f 50%, #2d3a8d 100%); }
+    100%{ background: linear-gradient(180deg, #0a1128 0%, #1a2a5e 50%, #2d3a8c 100%); }
+  }
+  @keyframes sunArc {
+    0%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    1%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    2%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    3%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    4%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    5%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    6%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    7%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    8%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    9%  { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    10% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    11% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    12% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    13% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    14% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    15% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    16% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    17% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    18% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    19% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    20% { left: 5.00%; top: 80.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 50px rgba(255, 126, 95, 0.000); }
+    21% { left: 6.50%; top: 76.34%; opacity: 0.259; background: radial-gradient(circle, #fff8b5 0%, #ffbf51 55%, #ff8c59 100%); box-shadow: 0 0 51px rgba(255, 140, 89, 0.156); }
+    22% { left: 8.00%; top: 72.68%; opacity: 0.741; background: radial-gradient(circle, #fff8bd 0%, #ffc555 55%, #ff9b53 100%); box-shadow: 0 0 52px rgba(255, 155, 83, 0.444); }
+    23% { left: 9.50%; top: 69.05%; opacity: 1.000; background: radial-gradient(circle, #fff9c5 0%, #ffcc5a 55%, #ffa94d 100%); box-shadow: 0 0 53px rgba(255, 169, 77, 0.600); }
+    24% { left: 11.00%; top: 65.45%; opacity: 1.000; background: radial-gradient(circle, #fff9cc 0%, #ffd35e 55%, #ffb747 100%); box-shadow: 0 0 54px rgba(255, 183, 71, 0.600); }
+    25% { left: 12.50%; top: 61.88%; opacity: 1.000; background: radial-gradient(circle, #fffad4 0%, #ffd962 55%, #ffc641 100%); box-shadow: 0 0 55px rgba(255, 198, 65, 0.600); }
+    26% { left: 14.00%; top: 58.37%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 56px rgba(255, 212, 59, 0.600); }
+    27% { left: 15.50%; top: 54.91%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 57px rgba(255, 212, 59, 0.600); }
+    28% { left: 17.00%; top: 51.53%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 58px rgba(255, 212, 59, 0.600); }
+    29% { left: 18.50%; top: 48.22%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 59px rgba(255, 212, 59, 0.600); }
+    30% { left: 20.00%; top: 45.00%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 60px rgba(255, 212, 59, 0.600); }
+    31% { left: 21.50%; top: 41.88%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 61px rgba(255, 212, 59, 0.600); }
+    32% { left: 23.00%; top: 38.86%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 62px rgba(255, 212, 59, 0.600); }
+    33% { left: 24.50%; top: 35.95%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 63px rgba(255, 212, 59, 0.600); }
+    34% { left: 26.00%; top: 33.16%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 63px rgba(255, 212, 59, 0.600); }
+    35% { left: 27.50%; top: 30.50%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 64px rgba(255, 212, 59, 0.600); }
+    36% { left: 29.00%; top: 27.98%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 65px rgba(255, 212, 59, 0.600); }
+    37% { left: 30.50%; top: 25.60%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 66px rgba(255, 212, 59, 0.600); }
+    38% { left: 32.00%; top: 23.37%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 66px rgba(255, 212, 59, 0.600); }
+    39% { left: 33.50%; top: 21.29%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 67px rgba(255, 212, 59, 0.600); }
+    40% { left: 35.00%; top: 19.38%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 67px rgba(255, 212, 59, 0.600); }
+    41% { left: 36.50%; top: 17.63%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 68px rgba(255, 212, 59, 0.600); }
+    42% { left: 38.00%; top: 16.05%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 68px rgba(255, 212, 59, 0.600); }
+    43% { left: 39.50%; top: 14.65%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 69px rgba(255, 212, 59, 0.600); }
+    44% { left: 41.00%; top: 13.43%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 69px rgba(255, 212, 59, 0.600); }
+    45% { left: 42.50%; top: 12.39%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 69px rgba(255, 212, 59, 0.600); }
+    46% { left: 44.00%; top: 11.53%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    47% { left: 45.50%; top: 10.86%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    48% { left: 47.00%; top: 10.38%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    49% { left: 48.50%; top: 10.10%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    50% { left: 50.00%; top: 10.00%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    51% { left: 51.50%; top: 10.10%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    52% { left: 53.00%; top: 10.38%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    53% { left: 54.50%; top: 10.86%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    54% { left: 56.00%; top: 11.53%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 70px rgba(255, 212, 59, 0.600); }
+    55% { left: 57.50%; top: 12.39%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 69px rgba(255, 212, 59, 0.600); }
+    56% { left: 59.00%; top: 13.43%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 69px rgba(255, 212, 59, 0.600); }
+    57% { left: 60.50%; top: 14.65%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 69px rgba(255, 212, 59, 0.600); }
+    58% { left: 62.00%; top: 16.05%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 68px rgba(255, 212, 59, 0.600); }
+    59% { left: 63.50%; top: 17.63%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 68px rgba(255, 212, 59, 0.600); }
+    60% { left: 65.00%; top: 19.38%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 67px rgba(255, 212, 59, 0.600); }
+    61% { left: 66.50%; top: 21.29%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 67px rgba(255, 212, 59, 0.600); }
+    62% { left: 68.00%; top: 23.37%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 66px rgba(255, 212, 59, 0.600); }
+    63% { left: 69.50%; top: 25.60%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 66px rgba(255, 212, 59, 0.600); }
+    64% { left: 71.00%; top: 27.98%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 65px rgba(255, 212, 59, 0.600); }
+    65% { left: 72.50%; top: 30.50%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 64px rgba(255, 212, 59, 0.600); }
+    66% { left: 74.00%; top: 33.16%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 63px rgba(255, 212, 59, 0.600); }
+    67% { left: 75.50%; top: 35.95%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 63px rgba(255, 212, 59, 0.600); }
+    68% { left: 77.00%; top: 38.86%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 62px rgba(255, 212, 59, 0.600); }
+    69% { left: 78.50%; top: 41.88%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 61px rgba(255, 212, 59, 0.600); }
+    70% { left: 80.00%; top: 45.00%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 60px rgba(255, 212, 59, 0.600); }
+    71% { left: 81.50%; top: 48.22%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 59px rgba(255, 212, 59, 0.600); }
+    72% { left: 83.00%; top: 51.53%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 58px rgba(255, 212, 59, 0.600); }
+    73% { left: 84.50%; top: 54.91%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 57px rgba(255, 212, 59, 0.600); }
+    74% { left: 86.00%; top: 58.37%; opacity: 1.000; background: radial-gradient(circle, #fffadc 0%, #ffe066 55%, #ffd43b 100%); box-shadow: 0 0 56px rgba(255, 212, 59, 0.600); }
+    75% { left: 87.50%; top: 61.88%; opacity: 1.000; background: radial-gradient(circle, #fff4d3 0%, #ffd065 55%, #f5bc43 100%); box-shadow: 0 0 55px rgba(245, 188, 67, 0.600); }
+    76% { left: 89.00%; top: 65.45%; opacity: 1.000; background: radial-gradient(circle, #ffeeca 0%, #ffbf64 55%, #eba44a 100%); box-shadow: 0 0 54px rgba(235, 164, 74, 0.600); }
+    77% { left: 90.50%; top: 69.05%; opacity: 1.000; background: radial-gradient(circle, #ffe8c1 0%, #ffaf63 55%, #e28d52 100%); box-shadow: 0 0 53px rgba(226, 141, 82, 0.600); }
+    78% { left: 92.00%; top: 72.68%; opacity: 0.741; background: radial-gradient(circle, #ffe2b7 0%, #ff9f61 55%, #d8755a 100%); box-shadow: 0 0 52px rgba(216, 117, 90, 0.444); }
+    79% { left: 93.50%; top: 76.34%; opacity: 0.259; background: radial-gradient(circle, #ffdcae 0%, #ff8e60 55%, #ce5d61 100%); box-shadow: 0 0 51px rgba(206, 93, 97, 0.156); }
+    80% { left: 95.00%; top: 80.00%; opacity: 0.000; background: radial-gradient(circle, #ffd6a5 0%, #ff7e5f 55%, #c44569 100%); box-shadow: 0 0 50px rgba(196, 69, 105, 0.000); }
+    81% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    82% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    83% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    84% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    85% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    86% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    87% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    88% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    89% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    90% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    91% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    92% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    93% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    94% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    95% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    96% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    97% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    98% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    99% { left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+    100%{ left: 50.00%; top: 95.00%; opacity: 0.000; background: radial-gradient(circle, #fff7ad 0%, #ffb84d 55%, #ff7e5f 100%); box-shadow: 0 0 0px rgba(255, 126, 95, 0.000); }
+  }
+  @keyframes moonArc {
+    0%  { left: 50.00%; top: 10.00%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    1%  { left: 51.50%; top: 10.10%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    2%  { left: 53.00%; top: 10.38%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    3%  { left: 54.50%; top: 10.86%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    4%  { left: 56.00%; top: 11.53%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    5%  { left: 57.50%; top: 12.39%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    6%  { left: 59.00%; top: 13.43%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    7%  { left: 60.50%; top: 14.65%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    8%  { left: 62.00%; top: 16.05%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    9%  { left: 63.50%; top: 17.63%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    10% { left: 65.00%; top: 19.38%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    11% { left: 66.50%; top: 21.29%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    12% { left: 68.00%; top: 23.37%; opacity: 0.950; box-shadow: 0 0 46px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    13% { left: 69.50%; top: 25.60%; opacity: 0.950; box-shadow: 0 0 46px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    14% { left: 71.00%; top: 27.98%; opacity: 0.950; box-shadow: 0 0 46px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    15% { left: 72.50%; top: 30.50%; opacity: 0.950; box-shadow: 0 0 46px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    16% { left: 74.00%; top: 33.16%; opacity: 0.950; box-shadow: 0 0 45px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    17% { left: 75.50%; top: 35.95%; opacity: 0.950; box-shadow: 0 0 45px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    18% { left: 77.00%; top: 38.86%; opacity: 0.950; box-shadow: 0 0 45px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    19% { left: 78.50%; top: 41.88%; opacity: 0.950; box-shadow: 0 0 44px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    20% { left: 80.00%; top: 45.00%; opacity: 0.950; box-shadow: 0 0 44px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    21% { left: 81.50%; top: 48.22%; opacity: 0.950; box-shadow: 0 0 44px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    22% { left: 83.00%; top: 51.53%; opacity: 0.950; box-shadow: 0 0 43px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    23% { left: 84.50%; top: 54.91%; opacity: 0.950; box-shadow: 0 0 43px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    24% { left: 86.00%; top: 58.37%; opacity: 0.950; box-shadow: 0 0 42px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    25% { left: 87.50%; top: 61.88%; opacity: 0.950; box-shadow: 0 0 42px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    26% { left: 89.00%; top: 65.45%; opacity: 0.950; box-shadow: 0 0 42px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    27% { left: 90.50%; top: 69.05%; opacity: 0.950; box-shadow: 0 0 41px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    28% { left: 92.00%; top: 72.68%; opacity: 0.704; box-shadow: 0 0 41px rgba(200, 220, 255, 0.407), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    29% { left: 93.50%; top: 76.34%; opacity: 0.246; box-shadow: 0 0 40px rgba(200, 220, 255, 0.143), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    30% { left: 95.00%; top: 80.00%; opacity: 0.000; box-shadow: 0 0 40px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    31% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    32% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    33% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    34% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    35% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    36% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    37% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    38% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    39% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    40% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    41% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    42% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    43% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    44% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    45% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    46% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    47% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    48% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    49% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    50% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    51% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    52% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    53% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    54% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    55% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    56% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    57% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    58% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    59% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    60% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    61% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    62% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    63% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    64% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    65% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    66% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    67% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    68% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    69% { left: 50.00%; top: 95.00%; opacity: 0.000; box-shadow: 0 0 0px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0); }
+    70% { left: 5.00%; top: 80.00%; opacity: 0.000; box-shadow: 0 0 40px rgba(200, 220, 255, 0.000), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    71% { left: 6.50%; top: 76.34%; opacity: 0.246; box-shadow: 0 0 40px rgba(200, 220, 255, 0.143), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    72% { left: 8.00%; top: 72.68%; opacity: 0.704; box-shadow: 0 0 41px rgba(200, 220, 255, 0.407), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    73% { left: 9.50%; top: 69.05%; opacity: 0.950; box-shadow: 0 0 41px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    74% { left: 11.00%; top: 65.45%; opacity: 0.950; box-shadow: 0 0 42px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    75% { left: 12.50%; top: 61.88%; opacity: 0.950; box-shadow: 0 0 42px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    76% { left: 14.00%; top: 58.37%; opacity: 0.950; box-shadow: 0 0 42px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    77% { left: 15.50%; top: 54.91%; opacity: 0.950; box-shadow: 0 0 43px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    78% { left: 17.00%; top: 51.53%; opacity: 0.950; box-shadow: 0 0 43px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    79% { left: 18.50%; top: 48.22%; opacity: 0.950; box-shadow: 0 0 44px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    80% { left: 20.00%; top: 45.00%; opacity: 0.950; box-shadow: 0 0 44px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    81% { left: 21.50%; top: 41.88%; opacity: 0.950; box-shadow: 0 0 44px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    82% { left: 23.00%; top: 38.86%; opacity: 0.950; box-shadow: 0 0 45px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    83% { left: 24.50%; top: 35.95%; opacity: 0.950; box-shadow: 0 0 45px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    84% { left: 26.00%; top: 33.16%; opacity: 0.950; box-shadow: 0 0 45px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    85% { left: 27.50%; top: 30.50%; opacity: 0.950; box-shadow: 0 0 46px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    86% { left: 29.00%; top: 27.98%; opacity: 0.950; box-shadow: 0 0 46px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    87% { left: 30.50%; top: 25.60%; opacity: 0.950; box-shadow: 0 0 46px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    88% { left: 32.00%; top: 23.37%; opacity: 0.950; box-shadow: 0 0 46px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    89% { left: 33.50%; top: 21.29%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    90% { left: 35.00%; top: 19.38%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    91% { left: 36.50%; top: 17.63%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    92% { left: 38.00%; top: 16.05%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    93% { left: 39.50%; top: 14.65%; opacity: 0.950; box-shadow: 0 0 47px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    94% { left: 41.00%; top: 13.43%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    95% { left: 42.50%; top: 12.39%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    96% { left: 44.00%; top: 11.53%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    97% { left: 45.50%; top: 10.86%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    98% { left: 47.00%; top: 10.38%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    99% { left: 48.50%; top: 10.10%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+    100%{ left: 50.00%; top: 10.00%; opacity: 0.950; box-shadow: 0 0 48px rgba(200, 220, 255, 0.550), inset -10px -8px 0 rgba(170, 190, 220, 0.35); }
+  }
+  @keyframes starsCycle {
+    0%  { opacity: 1.000; }
+    1%  { opacity: 1.000; }
+    2%  { opacity: 1.000; }
+    3%  { opacity: 1.000; }
+    4%  { opacity: 1.000; }
+    5%  { opacity: 1.000; }
+    6%  { opacity: 1.000; }
+    7%  { opacity: 1.000; }
+    8%  { opacity: 1.000; }
+    9%  { opacity: 1.000; }
+    10% { opacity: 1.000; }
+    11% { opacity: 1.000; }
+    12% { opacity: 1.000; }
+    13% { opacity: 1.000; }
+    14% { opacity: 1.000; }
+    15% { opacity: 1.000; }
+    16% { opacity: 1.000; }
+    17% { opacity: 1.000; }
+    18% { opacity: 1.000; }
+    19% { opacity: 0.995; }
+    20% { opacity: 0.964; }
+    21% { opacity: 0.906; }
+    22% { opacity: 0.826; }
+    23% { opacity: 0.727; }
+    24% { opacity: 0.617; }
+    25% { opacity: 0.500; }
+    26% { opacity: 0.383; }
+    27% { opacity: 0.273; }
+    28% { opacity: 0.174; }
+    29% { opacity: 0.094; }
+    30% { opacity: 0.036; }
+    31% { opacity: 0.005; }
+    32% { opacity: 0.000; }
+    33% { opacity: 0.000; }
+    34% { opacity: 0.000; }
+    35% { opacity: 0.000; }
+    36% { opacity: 0.000; }
+    37% { opacity: 0.000; }
+    38% { opacity: 0.000; }
+    39% { opacity: 0.000; }
+    40% { opacity: 0.000; }
+    41% { opacity: 0.000; }
+    42% { opacity: 0.000; }
+    43% { opacity: 0.000; }
+    44% { opacity: 0.000; }
+    45% { opacity: 0.000; }
+    46% { opacity: 0.000; }
+    47% { opacity: 0.000; }
+    48% { opacity: 0.000; }
+    49% { opacity: 0.000; }
+    50% { opacity: 0.000; }
+    51% { opacity: 0.000; }
+    52% { opacity: 0.000; }
+    53% { opacity: 0.000; }
+    54% { opacity: 0.000; }
+    55% { opacity: 0.000; }
+    56% { opacity: 0.000; }
+    57% { opacity: 0.000; }
+    58% { opacity: 0.000; }
+    59% { opacity: 0.000; }
+    60% { opacity: 0.000; }
+    61% { opacity: 0.000; }
+    62% { opacity: 0.000; }
+    63% { opacity: 0.000; }
+    64% { opacity: 0.000; }
+    65% { opacity: 0.000; }
+    66% { opacity: 0.000; }
+    67% { opacity: 0.000; }
+    68% { opacity: 0.000; }
+    69% { opacity: 0.005; }
+    70% { opacity: 0.036; }
+    71% { opacity: 0.094; }
+    72% { opacity: 0.174; }
+    73% { opacity: 0.273; }
+    74% { opacity: 0.383; }
+    75% { opacity: 0.500; }
+    76% { opacity: 0.617; }
+    77% { opacity: 0.727; }
+    78% { opacity: 0.826; }
+    79% { opacity: 0.906; }
+    80% { opacity: 0.964; }
+    81% { opacity: 0.995; }
+    82% { opacity: 1.000; }
+    83% { opacity: 1.000; }
+    84% { opacity: 1.000; }
+    85% { opacity: 1.000; }
+    86% { opacity: 1.000; }
+    87% { opacity: 1.000; }
+    88% { opacity: 1.000; }
+    89% { opacity: 1.000; }
+    90% { opacity: 1.000; }
+    91% { opacity: 1.000; }
+    92% { opacity: 1.000; }
+    93% { opacity: 1.000; }
+    94% { opacity: 1.000; }
+    95% { opacity: 1.000; }
+    96% { opacity: 1.000; }
+    97% { opacity: 1.000; }
+    98% { opacity: 1.000; }
+    99% { opacity: 1.000; }
+    100%{ opacity: 1.000; }
+  }
+  @keyframes textCycle {
+    0%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    1%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    2%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    3%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    4%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    5%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    6%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    7%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    8%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    9%  { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    10% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    11% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    12% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    13% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    14% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    15% { color: #e8eaf6; text-shadow: 0.00px 0.00px 11.99px rgba(255, 255, 255, 0.181); }
+    16% { color: #e4e6f3; text-shadow: 0.04px 0.04px 11.78px rgba(255, 255, 255, 0.195); }
+    17% { color: #dadced; text-shadow: 0.12px 0.12px 11.29px rgba(255, 255, 255, 0.228); }
+    18% { color: #cccee4; text-shadow: 0.24px 0.24px 10.54px rgba(255, 255, 255, 0.280); }
+    19% { color: #b9bbd7; text-shadow: 0.41px 0.41px 9.56px rgba(255, 255, 255, 0.347); }
+    20% { color: #a3a5c8; text-shadow: 0.60px 0.60px 8.39px rgba(255, 255, 255, 0.427); }
+    21% { color: #8a8cb8; text-shadow: 0.82px 0.82px 7.09px rgba(255, 255, 255, 0.516); }
+    22% { color: #7072a6; text-shadow: 1.05px 1.05px 5.72px rgba(255, 255, 255, 0.609); }
+    23% { color: #565795; text-shadow: 1.28px 1.28px 4.34px rgba(255, 255, 255, 0.703); }
+    24% { color: #3d3e84; text-shadow: 1.49px 1.49px 3.03px rgba(255, 255, 255, 0.793); }
+    25% { color: #272876; text-shadow: 1.69px 1.69px 1.88px rgba(255, 255, 255, 0.872); }
+    26% { color: #15166a; text-shadow: 1.84px 1.84px 0.94px rgba(255, 255, 255, 0.936); }
+    27% { color: #090a62; text-shadow: 1.95px 1.95px 0.29px rgba(255, 255, 255, 0.980); }
+    28% { color: #03045e; text-shadow: 2.00px 2.00px 0.01px rgba(255, 255, 255, 0.999); }
+    29% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    30% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    31% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    32% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    33% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    34% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    35% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    36% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    37% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    38% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    39% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    40% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    41% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    42% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    43% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    44% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    45% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    46% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    47% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    48% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    49% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    50% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    51% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    52% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    53% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    54% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    55% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    56% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    57% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    58% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    59% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    60% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    61% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    62% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    63% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    64% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    65% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    66% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    67% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    68% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    69% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    70% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    71% { color: #03045e; text-shadow: 2.00px 2.00px 0.00px rgba(255, 255, 255, 1.000); }
+    72% { color: #03045e; text-shadow: 2.00px 2.00px 0.01px rgba(255, 255, 255, 0.999); }
+    73% { color: #090a62; text-shadow: 1.95px 1.95px 0.29px rgba(255, 255, 255, 0.980); }
+    74% { color: #15166a; text-shadow: 1.84px 1.84px 0.94px rgba(255, 255, 255, 0.936); }
+    75% { color: #272876; text-shadow: 1.69px 1.69px 1.87px rgba(255, 255, 255, 0.872); }
+    76% { color: #3d3e84; text-shadow: 1.49px 1.49px 3.03px rgba(255, 255, 255, 0.793); }
+    77% { color: #565795; text-shadow: 1.28px 1.28px 4.34px rgba(255, 255, 255, 0.703); }
+    78% { color: #7072a6; text-shadow: 1.05px 1.05px 5.72px rgba(255, 255, 255, 0.609); }
+    79% { color: #8a8cb8; text-shadow: 0.82px 0.82px 7.09px rgba(255, 255, 255, 0.516); }
+    80% { color: #a3a5c8; text-shadow: 0.60px 0.60px 8.39px rgba(255, 255, 255, 0.427); }
+    81% { color: #b9bbd7; text-shadow: 0.41px 0.41px 9.56px rgba(255, 255, 255, 0.347); }
+    82% { color: #cccee4; text-shadow: 0.24px 0.24px 10.54px rgba(255, 255, 255, 0.280); }
+    83% { color: #dadced; text-shadow: 0.12px 0.12px 11.29px rgba(255, 255, 255, 0.228); }
+    84% { color: #e4e6f3; text-shadow: 0.04px 0.04px 11.78px rgba(255, 255, 255, 0.195); }
+    85% { color: #e8eaf6; text-shadow: 0.00px 0.00px 11.99px rgba(255, 255, 255, 0.181); }
+    86% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    87% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    88% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    89% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    90% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    91% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    92% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    93% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    94% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    95% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    96% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    97% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    98% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    99% { color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+    100%{ color: #e8eaf6; text-shadow: 0.00px 0.00px 12.00px rgba(255, 255, 255, 0.180); }
+  }
+  .hero h1 {
+    font-size: 3.8rem; margin-bottom: 1rem; font-weight: 800; position: relative; z-index: 2;
+    color: #03045e; text-shadow: 2px 2px 0 #fff;
+    animation: textCycle 60s linear -30s infinite;
+  }
+  .hero p { font-size: 1.25rem; color: #023e8a; position: relative; z-index: 2; font-weight: 500; animation: floatY 5s ease-in-out infinite, textCycle 60s linear -30s infinite; }
+  .hero .date {
+    display: inline-block; margin-top: 1.5rem; padding: .7rem 1.8rem;
+    background: rgba(255,255,255,.7);
+    border: 2px solid rgba(255, 255, 255, .85);
+    border-radius: 30px; color: #03045e; font-weight: bold; position: relative; z-index: 2;
+    box-shadow: 0 6px 18px rgba(0, 119, 150, .15);
+  }
+  @keyframes floatY {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+  }
+
+  .hero .waves { position: absolute; left: 0; bottom: 0; width: 100%; line-height: 0; pointer-events: none; }
+  .hero .wave-layer {
+    position: absolute; left: 0; bottom: 0; width: 200%; height: 120px;
+    display: block;
+  }
+  .hero .wave-layer svg { width: 100%; height: 100%; display: block; }
+  .hero .wave-1 { animation: waveMove 12s linear infinite; opacity: .4; }
+  .hero .wave-2 { animation: waveMove 18s linear infinite reverse; opacity: .25; }
+  .hero .wave-3 { animation: waveMove 9s linear infinite; opacity: .7; }
+  @keyframes waveMove {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero { animation: none; background: linear-gradient(180deg, #c8e8f4 0%, #b8e2ee 50%, #88cce0 100%); }
+    .hero .sun { animation: none; left: 50%; top: 10%; opacity: 1; }
+    .hero .moon, .hero .stars { animation: none; opacity: 0; }
+    .hero h1 { animation: none; color: #03045e; text-shadow: 2px 2px 0 #fff; }
+    .hero p { animation: none; color: #03045e; text-shadow: 2px 2px 0 #fff; }
+    .hero .wave-1, .hero .wave-2, .hero .wave-3 { animation: none; }
+  }
+
+  .cards-title { text-align: center; font-size: 2rem; font-weight: 500; margin: 6rem auto 1rem; color: #181d26; letter-spacing: -.01em; }
+  .cards-sub { text-align: center; color: #41454d; margin-bottom: 3rem; font-weight: 400; }
+  .cards {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px; max-width: 1440px; margin: 0 auto 6rem; padding: 0 32px;
+  }
+  .card {
+    background: #fff; border-radius: 10px; overflow: hidden; position: relative;
+    border: 1px solid #dddddd;
+    opacity: 0; transform: translateY(40px);
+    transition: opacity .6s ease, transform .5s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .card.visible { opacity: 1; transform: translateY(0); }
+  .card.visible:hover { box-shadow: 0 12px 28px rgba(24, 29, 38, .12); border-color: #9297a0; transition: box-shadow .25s ease, border-color .25s ease; }
+  .card .img { height: 200px; position: relative; overflow: hidden; background: #f8fafc; }
+  .card .img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+  .card:hover .img img { transform: scale(1.05); }
+  .card .body { padding: 24px; }
+  .card .body h3 { margin-bottom: .5rem; font-size: 1.15rem; font-weight: 500; color: #181d26; }
+  .card .body .tag {
+    display: inline-block; font-size: .72rem; padding: .2rem .6rem; border-radius: 6px;
+    margin-bottom: .8rem; font-weight: 500; background: #fde6dd; color: #aa2d00;
+    text-transform: uppercase; letter-spacing: .04em;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card { opacity: 1; transform: none; }
+  }
+
+  .guestbook { max-width: 720px; margin: 0 auto 96px; padding: 0 32px; }
+  .gb-title { font-size: 32px; font-weight: 400; color: #181d26; margin: 0 0 8px; line-height: 1.2; letter-spacing: -.01em; }
+  .gb-sub { color: #41454d; font-size: 16px; margin: 0 0 32px; }
+  .gb-form { display: flex; flex-direction: column; gap: 12px; margin-bottom: 40px; }
+  .gb-form input, .gb-form textarea {
+    width: 100%; padding: 12px 16px; border: 1px solid #dddddd; border-radius: 6px;
+    background: #ffffff; color: #181d26; font-size: 14px; font-family: inherit; line-height: 1.5;
+    resize: vertical;
+  }
+  .gb-form input:focus, .gb-form textarea:focus { outline: none; border-color: #458fff; }
+  .gb-form textarea { min-height: 96px; }
+  .gb-form button {
+    align-self: flex-start; padding: 12px 24px; border: none; border-radius: 12px;
+    background: #181d26; color: #ffffff; font-size: 14px; font-weight: 500; cursor: pointer;
+    transition: background .2s; font-family: inherit;
+  }
+  .gb-form button:hover { background: #0d1218; }
+  .gb-form button:disabled { opacity: .6; cursor: default; }
+  .gb-list { display: flex; flex-direction: column; gap: 12px; }
+  .gb-entry {
+    background: #ffffff; border: 1px solid #dddddd; border-radius: 10px; padding: 16px 20px;
+  }
+  .gb-entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 6px; }
+  .gb-entry-meta { display: flex; align-items: center; gap: 8px; }
+  .gb-entry-name { font-size: 14px; font-weight: 500; color: #181d26; }
+  .gb-entry-time { font-size: 12px; color: #9297a0; white-space: nowrap; }
+  .gb-entry-del {
+    background: none; border: none; color: #9297a0; font-size: 12px; cursor: pointer;
+    padding: 2px 8px; border-radius: 6px; font-family: inherit; transition: color .2s, background .2s;
+  }
+  .gb-entry-del:hover { color: #aa2d00; background: #fde6dd; }
+  .gb-entry-msg { font-size: 14px; color: #333840; line-height: 1.6; white-space: pre-wrap; word-break: break-word; margin: 0; }
+  .gb-empty { color: #9297a0; font-size: 14px; text-align: center; padding: 24px; margin: 0; }
+
+  footer {
+    color: #41454d; text-align: center; padding: 64px 24px; margin-top: 0;
+    background: #ffffff; border-top: 1px solid #dddddd;
+    font-size: 14px;
+  }
+  footer a { color: #1b61c9; }
+
+  .dday {
+    position: fixed; left: 20px; bottom: 20px; z-index: 200;
+    display: flex; align-items: center; gap: 10px;
+    padding: 12px 20px; border-radius: 12px;
+    background: #181d26; color: #ffffff; font-weight: 500; font-size: 14px;
+    box-shadow: 0 4px 12px rgba(24, 29, 38, .25);
+  }
+  .dday .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #f4d35e; box-shadow: 0 0 8px #f4d35e;
+    animation: ddayBlink 1.4s ease-in-out infinite;
+  }
+  .dday .label { font-size: 11px; opacity: .7; letter-spacing: .5px; line-height: 1.2; }
+  .dday .count { font-size: 15px; line-height: 1.2; font-weight: 500; }
+  .dday .count span { color: #f4d35e; }
+  @keyframes ddayBlink {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: .4; transform: scale(.8); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .dday .dot { animation: none; }
+  }
+
+  .hero-badge {
+    position: absolute; top: 26px; left: 26px; z-index: 3;
+    display: flex; align-items: stretch;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ffd43b 100%);
+    color: #fff; font-weight: 800; text-align: center; line-height: 1.15; letter-spacing: .5px;
+    border: 3px dashed #fff; border-radius: 12px;
+    filter: drop-shadow(0 10px 16px rgba(0,0,0,.25));
+    transform: rotate(-12deg);
+    --notch: 10px;
+    -webkit-mask:
+      radial-gradient(var(--notch) at var(--notch) 50%, #0000 98%, #000) 0 0 / 51% 100% no-repeat,
+      radial-gradient(var(--notch) at calc(100% - var(--notch)) 50%, #0000 98%, #000) 100% 0 / 51% 100% no-repeat;
+    mask:
+      radial-gradient(var(--notch) at var(--notch) 50%, #0000 98%, #000) 0 0 / 51% 100% no-repeat,
+      radial-gradient(var(--notch) at calc(100% - var(--notch)) 50%, #0000 98%, #000) 100% 0 / 51% 100% no-repeat;
+    animation: badgeBounce 4s ease-in-out infinite;
+  }
+  .hero-badge .main { padding: 10px 16px; display: flex; flex-direction: column; justify-content: center; }
+  .hero-badge .stub {
+    padding: 10px 12px; display: flex; flex-direction: column; justify-content: center; align-items: center;
+    border-left: 2px dashed rgba(255,255,255,.85);
+  }
+  .hero-badge .b-small { font-size: .58rem; letter-spacing: 1.5px; opacity: .95; }
+  .hero-badge .b-big { font-size: 1.15rem; margin: 1px 0; text-shadow: 0 1px 2px rgba(0,0,0,.2); }
+  .hero-badge .b-sub { font-size: .66rem; opacity: .95; }
+  .hero-badge .s-no { font-size: .52rem; opacity: .9; letter-spacing: 1px; }
+  .hero-badge .s-num { font-size: 1.05rem; text-shadow: 0 1px 2px rgba(0,0,0,.2); }
+  @keyframes badgeBounce {
+    0%, 50%, 100% { transform: rotate(-12deg) translateY(0) scale(1, 1); }
+    9%  { transform: rotate(-12deg) translateY(-20px) scale(1, 1); }
+    16% { transform: rotate(-12deg) translateY(0) scale(1.1, 0.9); }
+    21% { transform: rotate(-12deg) translateY(0) scale(1, 1); }
+    26% { transform: rotate(-12deg) translateY(-10px) scale(1, 1); }
+    32% { transform: rotate(-12deg) translateY(0) scale(1.06, 0.94); }
+    37% { transform: rotate(-12deg) translateY(0) scale(1, 1); }
+    41% { transform: rotate(-12deg) translateY(-4px) scale(1, 1); }
+    45% { transform: rotate(-12deg) translateY(0) scale(1, 1); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hero-badge { animation: none; }
+  }
+
+  @media (max-width: 900px) {
+    .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .cards-title { font-size: 28px; }
+  }
+
+  @media (max-width: 600px) {
+    .navbar { height: auto; flex-direction: column; gap: 8px; padding: 12px 20px; }
+    .navbar .logo { font-size: 16px; }
+    .navbar .menu { gap: 16px; flex-wrap: wrap; justify-content: center; }
+    .navbar .menu a { font-size: 13px; }
+
+    .hero { padding: 5.5rem 1.25rem 6rem; }
+    .hero h1 { font-size: 2rem; line-height: 1.25; }
+    .hero p { font-size: 1rem; }
+    .hero .date { font-size: 13px; padding: 10px 16px; }
+
+    .hero-badge { top: 14px; left: 14px; }
+    .hero-badge .main { padding: 8px 12px; }
+    .hero-badge .stub { padding: 8px 10px; }
+    .hero-badge .b-big { font-size: 1rem; }
+    .hero-badge .b-small { font-size: .52rem; }
+    .hero-badge .b-sub { font-size: .6rem; }
+    .hero-badge .s-num { font-size: .9rem; }
+
+    .cards { grid-template-columns: 1fr; gap: 20px; padding: 0 20px; margin-bottom: 64px; }
+    .cards-title { font-size: 24px; margin-top: 64px; }
+    .cards-sub { font-size: 14px; margin-bottom: 32px; }
+    .card .img { height: 180px; }
+
+    .guestbook { padding: 0 20px; margin-bottom: 80px; }
+    .gb-title { font-size: 24px; }
+    .gb-sub { font-size: 14px; margin-bottom: 24px; }
+    .gb-form button { align-self: stretch; }
+
+    footer { padding: 40px 20px; }
+
+    .dday { left: 12px; bottom: 12px; padding: 10px 14px; font-size: 13px; gap: 8px; }
+    .dday .label { display: none; }
+  }
+</style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">축제 2026</div>
+    <ul class="menu">
+      <li><a href="#">홈</a></li>
+      <li><a href="#">프로그램</a></li>
+      <li><a href="#">공연</a></li>
+      <li><a href="#">오시는길</a></li>
+      <li><a href="#">문의</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-badge" aria-hidden="true">
+      <div class="main">
+        <span class="b-small">2026</span>
+        <span class="b-big">FEST</span>
+        <span class="b-sub">여름축제</span>
+      </div>
+      <div class="stub">
+        <span class="s-no">NO</span>
+        <span class="s-num">07</span>
+      </div>
+    </div>
+    <div class="stars" aria-hidden="true"></div>
+    <div class="moon" aria-hidden="true"></div>
+    <div class="sun"></div>
+    <h1>여름의 청량, 빛나는 축제</h1>
+    <p>맑은 바닷바람과 음악이 어우러지는 시원한 3일</p>
+    <span class="date">2026.07.24 - 07.26 | 해변 특별무대</span>
+    <div class="waves" aria-hidden="true">
+      <div class="wave-layer wave-1">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path fill="#ffffff" d="M0,60 C240,100 480,20 720,60 C960,100 1200,20 1440,60 C1680,100 1920,20 2160,60 C2400,100 2640,20 2880,60 L2880,120 L0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-2">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path fill="#ffffff" d="M0,70 C240,30 480,110 720,70 C960,30 1200,110 1440,70 C1680,30 1920,110 2160,70 C2400,30 2640,110 2880,70 L2880,120 L0,120 Z"></path>
+        </svg>
+      </div>
+      <div class="wave-layer wave-3">
+        <svg viewBox="0 0 2880 120" preserveAspectRatio="none">
+          <path fill="#ffffff" d="M0,80 C240,105 480,55 720,80 C960,105 1200,55 1440,80 C1680,105 1920,55 2160,80 C2400,105 2640,55 2880,80 L2880,120 L0,120 Z"></path>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <h2 class="cards-title">이번 축제 하이라이트</h2>
+  <p class="cards-sub">음악 · 푸드 · 체험 · 이벤트 · 마켓 · 웰니스, 여섯 가지로 채우는 여름</p>
+  <section class="cards">
+    <article class="card">
+      <div class="img">
+        <img src="https://picsum.photos/seed/concert/600/400" alt="비치 라이브 콘서트" loading="lazy">
+      </div>
+      <div class="body">
+        <span class="tag">음악</span>
+        <h3>비치 라이브 콘서트</h3>
+        <p>해변 무대에서 펼쳐지는 시원한 라이브. 파도 소리와 어우러지는 음악을 만나보세요.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img">
+        <img src="https://picsum.photos/seed/summerfood/600/400" alt="썸머 워터멜론존" loading="lazy">
+      </div>
+      <div class="body">
+        <span class="tag">푸드</span>
+        <h3>썸머 워터멜론존</h3>
+        <p>시원한 수박과 빙수, 청량한 과일 음료로 더위를 싹 날려보세요.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img">
+        <img src="https://picsum.photos/seed/surfing/600/400" alt="쿨 서핑 워크숍" loading="lazy">
+      </div>
+      <div class="body">
+        <span class="tag">체험</span>
+        <h3>쿨 서핑 워크숍</h3>
+        <p>파도를 가르는 서핑 체험과 해변 아트 클래스로 시원한 여름을 즐기세요.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img">
+        <img src="https://picsum.photos/seed/fireworks/600/400" alt="야간 불꽃놀이" loading="lazy">
+      </div>
+      <div class="body">
+        <span class="tag">이벤트</span>
+        <h3>야간 불꽃놀이</h3>
+        <p>여름 밤하늘을 수놓는 대형 불꽃쇼. 바다 위로 펼쳐지는 환상적인 라이트쇼를 만나보세요.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img">
+        <img src="https://picsum.photos/seed/market/600/400" alt="해변 플리마켓" loading="lazy">
+      </div>
+      <div class="body">
+        <span class="tag">마켓</span>
+        <h3>해변 플리마켓</h3>
+        <p>핸드메이드 소품, 여름 소품, 간식까지. 바닷바람 맞으며 즐기는 감성 야시장.</p>
+      </div>
+    </article>
+    <article class="card">
+      <div class="img">
+        <img src="https://picsum.photos/seed/yoga/600/400" alt="선셋 요가" loading="lazy">
+      </div>
+      <div class="body">
+        <span class="tag">웰니스</span>
+        <h3>선셋 요가</h3>
+        <p>해 질 녘 해변에서 즐기는 힐링 요가. 노을과 파도 소리와 함께 몸과 마음을 쉬어가세요.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="guestbook">
+    <h2 class="gb-title">방명록</h2>
+    <p class="gb-sub">축제에 남길 한마디를 남겨주세요</p>
+    <form id="gb-form" class="gb-form" autocomplete="off">
+      <input id="gb-name" type="text" placeholder="이름" maxlength="50" required>
+      <textarea id="gb-message" placeholder="메시지를 남겨주세요 (최대 1000자)" maxlength="1000" required></textarea>
+      <input id="gb-password" type="password" placeholder="비밀번호 (4자 이상 · 삭제 시 필요)" minlength="4" maxlength="100" required>
+      <button type="submit" id="gb-submit">남기기</button>
+    </form>
+    <div id="gb-list" class="gb-list" aria-live="polite"></div>
+  </section>
+
+  <footer>
+    <p>© 2026 여름 축제 조직위원회 | 사업자등록번호: 123-45-67890</p>
+    <p>문의: <a href="mailto:info@festival.kr">info@festival.kr</a> | 전화: 02-1234-5678</p>
+  </footer>
+
+  <div class="dday" role="status" aria-live="polite">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="label">축제까지<br>2026.07.24</span>
+    <span class="count" id="ddayCount">D-<span>3</span></span>
+  </div>
+
+  <script>
+    (function () {
+      var target = new Date('2026-07-24T00:00:00');
+      var now = new Date();
+      var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      var end = new Date('2026-07-26T23:59:59');
+      var diff = Math.ceil((target - today) / (1000 * 60 * 60 * 24));
+      var el = document.getElementById('ddayCount');
+      var html;
+      if (diff > 0) {
+        html = 'D-<span>' + diff + '</span>';
+      } else if (now <= end) {
+        html = 'D-<span>DAY</span>';
+      } else {
+        html = 'D+<span>' + Math.abs(diff) + '</span>';
+      }
+      el.innerHTML = html;
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var cards = document.querySelectorAll('.card');
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce || !('IntersectionObserver' in window)) {
+        cards.forEach(function (c) { c.classList.add('visible'); });
+        return;
+      }
+      var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          var i = Array.prototype.indexOf.call(cards, entry.target);
+          var delay = (i % 3) * 120;
+          entry.target.style.transitionDelay = delay + 'ms';
+          entry.target.classList.add('visible');
+          obs.unobserve(entry.target);
+          setTimeout(function () { entry.target.style.transitionDelay = '0ms'; }, delay + 700);
+        });
+      }, { threshold: 0.15 });
+      cards.forEach(function (c) { obs.observe(c); });
+    })();
+  </script>
+
+  <script type="module">
+    import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+    const supabase = createClient(
+      'https://yznxnkqsuucaeddkcojo.supabase.co',
+      'sb_publishable_NHoszOONALOj0TTSbQnMLw_RudKwtB9'
+    );
+
+    const listEl = document.getElementById('gb-list');
+    const form = document.getElementById('gb-form');
+    const nameEl = document.getElementById('gb-name');
+    const msgEl = document.getElementById('gb-message');
+    const pwEl = document.getElementById('gb-password');
+    const btn = document.getElementById('gb-submit');
+
+    const escapeHtml = (s) => String(s).replace(/[&<>"']/g, (c) =>
+      ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const fmtTime = (iso) => {
+      try { return new Date(iso).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' }); }
+      catch (e) { return iso; }
+    };
+
+    function render(entries) {
+      if (!entries || !entries.length) {
+        listEl.innerHTML = '<p class="gb-empty">아직 글이 없어요. 첫 글을 남겨주세요!</p>';
+        return;
+      }
+      listEl.innerHTML = entries.map((e) => `
+        <article class="gb-entry">
+          <div class="gb-entry-head">
+            <span class="gb-entry-name">${escapeHtml(e.name)}</span>
+            <div class="gb-entry-meta">
+              <span class="gb-entry-time">${escapeHtml(fmtTime(e.created_at))}</span>
+              <button class="gb-entry-del" data-id="${e.id}" type="button" aria-label="삭제">삭제</button>
+            </div>
+          </div>
+          <p class="gb-entry-msg">${escapeHtml(e.message)}</p>
+        </article>
+      `).join('');
+    }
+
+    async function load() {
+      const { data, error } = await supabase
+        .from('guestbook')
+        .select('id,name,message,created_at')
+        .order('created_at', { ascending: false })
+        .limit(50);
+      if (error) { listEl.innerHTML = '<p class="gb-empty">불러오지 못했습니다.</p>'; return; }
+      render(data);
+    }
+
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const name = nameEl.value.trim();
+      const message = msgEl.value.trim();
+      const password = pwEl.value;
+      if (!name || !message || password.length < 4) return;
+      btn.disabled = true; btn.textContent = '남기는 중...';
+      const { error } = await supabase.rpc('sign_guestbook', {
+        p_name: name, p_message: message, p_password: password,
+      });
+      btn.disabled = false; btn.textContent = '남기기';
+      if (error) { alert('등록 실패: ' + error.message); return; }
+      nameEl.value = ''; msgEl.value = ''; pwEl.value = '';
+      load();
+    });
+
+    listEl.addEventListener('click', async (ev) => {
+      const delBtn = ev.target.closest('.gb-entry-del');
+      if (!delBtn) return;
+      const id = delBtn.dataset.id;
+      const password = window.prompt('삭제하려면 글 작성 시 입력한 비밀번호를 입력하세요');
+      if (password === null) return;
+      if (password.length < 4) { alert('비밀번호를 입력하세요.'); return; }
+      delBtn.disabled = true;
+      const { data, error } = await supabase.rpc('delete_guestbook_entry', {
+        p_id: id, p_password: password,
+      });
+      delBtn.disabled = false;
+      if (error) { alert('삭제 실패: ' + error.message); return; }
+      if (data === true) { load(); } else { alert('비밀번호가 일치하지 않습니다.'); }
+    });
+
+    load();
+  </script>
+
+</body>
+</html>

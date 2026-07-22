@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+.env.*
+opencode.json
+
+# opencode local tooling
+.agents/
+skills-lock.json
+
+# build / cache
+dist/
+.cache/
+
+# os
+.DS_Store
+Thumbs.db
